@@ -1,0 +1,33 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Maps/Level1.umap",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/ThirdPerson/MI_ThirdPersonColWay.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Behavior/BP_Zombie.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Behavior/BP_ZAI.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Behavior/BB_Zombie.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Behavior/BT_Zombie.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Behavior/BTT_Ataca.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Behavior/BTTask_IrPRandom.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Characters/Mutant_Idle.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Characters/Walking__1_.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Characters/Walking__1__Anim.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Characters/Walking__1__PhysicsAsset.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Characters/Walking__1__Skeleton.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Characters/WorldWar_zombie_material.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Characters/world_war_zombie_diffuse.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Characters/world_war_zombie_normal.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Characters/world_war_zombie_specular.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Ani/Ani_Zombie.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Maps/Menu.umap",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/WG/WG_UI.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/WG/WG_Menu.uasset",
+				"C:/Users/agapi/OneDrive/Documentos/GitHub/VRProy/Content/Characters/Walking.uasset"
+			]
+		}
+	]
+}
